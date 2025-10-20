@@ -18,7 +18,8 @@
 }
 
 @media (max-width:768px) {
-  .hero-block { text-align: center;
+  .hero-block { 
+    text-align: center;
   }
 }
 .main-block {
