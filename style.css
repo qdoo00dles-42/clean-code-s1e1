@@ -1,49 +1,49 @@
 /* Basic Style */
-.body {
+.todo-block {
   background-color: #f8f8f8;
   color: #333;
   font-family: Lato, sans-serif;
 }
-.hero-block {
+.todo-block__header {
   width: 500px;
   margin: 0 auto;
   display: block;
   text-align: right;
 }
-.hero-block .hero-block__image {
+.todo-block__header .hero__img {
   width: 100%;
 }
-.hero-block .more-info {
+.todo-block__header .hero__link {
   font-family: fantasy, cursive;
 }
 
 @media (max-width: 768px) {
-  .hero-block {
+  .todo-block__header {
     text-align: center;
   }
 }
-.main-block {
+.todo-block__main {
   display: block;
   width: 500px;
   margin: 0 auto 0;
 }
-.task {
+.todo__task {
   width: 56%;
   display: inline-block;
   flex-grow: 1;
 }
-.task-row-wrapper {
+.todo__task-row-wrapper {
   display: flex;
 }
-.tasks__list {
+.tasks {
   margin: 0;
   padding: 0px;
 }
 .tasks__item,
-.header {
+.todo__title {
   list-style: none;
 }
-.input,
+.todo__input,
 .btn {
   outline: none;
 }
@@ -61,7 +61,7 @@
 }
 /* Heading */
 .h3,
-.label[for="new-task"] {
+.todo__label[for="new-task"] {
   color: #333;
   font-weight: 700;
   font-size: 15px;
@@ -70,7 +70,7 @@
   margin: 0;
   text-transform: uppercase;
 }
-.input[type="text"] {
+.todo__input[type="text"] {
   margin: 0;
   font-size: 18px;
   line-height: 18px;
@@ -82,20 +82,20 @@
   font-family: Lato, sans-serif;
   color: #888;
 }
-.input[type="text"]:focus {
+.todo__input[type="text"]:focus {
   color: #333;
 }
 
-/* New Task */
-.label[for="new-task"] {
+/* New todo__task */
+.todo__label[for="new-task"] {
   display: block;
   margin: 0 0 20px;
 }
-.input#new-task {
+.todo__input#new-task {
   width: 318px;
 }
 
-/* Task list */
+/* todo__task list */
 .tasks__item {
   overflow: hidden;
   padding: 20px 0;
@@ -109,43 +109,43 @@
   vertical-align: middle;
 }
 
-.tasks__item > .input[type="checkbox"] {
+.tasks__item > .todo__input[type="checkbox"] {
   margin: 0 10px;
 }
-.tasks__item > .label {
+.tasks__item > .todo__label {
   padding-left: 10px;
   box-sizing: border-box;
   font-size: 18px;
   width: 226px;
 }
-.tasks__item > .input[type="text"] {
+.tasks__item > .todo__input[type="text"] {
   width: 226px;
 }
-.btn.delete img {
+.btn_delete img {
   height: 2em;
   transform: rotateZ(45deg);
   transition: transform 200ms ease-in;
 }
-.btn.delete img:hover {
+.btn_delete img:hover {
   transform: rotateZ(0);
 }
 
 /* Completed */
-.tasks__list#completed-tasks .label {
+.tasks#completed-tasks .todo__label {
   text-decoration: line-through;
   color: #888;
 }
 
-/* Edit Task */
-.tasks__list .tasks__item .input[type="text"] {
+/* Edit todo__task */
+.tasks .tasks__item .todo__input[type="text"] {
   display: none;
 }
 
-.tasks__list .tasks__item.edit-mode .input[type="text"] {
+.tasks .tasks__item.tasks__item_edit .todo__input[type="text"] {
   display: inline-block;
   width: 224px;
 }
 
-.tasks__list .tasks__item.edit-mode .label {
+.tasks .tasks__item.tasks__item_edit .todo__label {
   display: none;
 }
